@@ -1,0 +1,21 @@
+# Drafts for review, never publish
+promo_drafts.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local test outputs (sample outputs live in examples/sample_output/)
+test_output/
+merged.xlsx
+*.tmp
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*
