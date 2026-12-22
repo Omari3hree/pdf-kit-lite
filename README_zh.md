@@ -128,6 +128,8 @@ Saved 2 range file(s) to examples/sample_output/doc_02_ranges (source: doc_02.pd
 
 如果免费版已经够用，欢迎直接使用。如果需要更多工具，可以看看专业版：[Gumroad 上的 PDF Automation Kit](https://5836123617810.gumroad.com/l/pdf-automation-kit)。
 
+> **表格和 PDF 都要处理？** [Python Office Automation Bundle（Excel + PDF 办公自动化合集，12 个工具 + 菜单）](https://5836123617810.gumroad.com/l/office-automation-bundle) 同时包含两套专业版（Excel Automation Kit $9 + PDF Automation Kit $9，分开买共 $18），合集价 **$14**，立省 $4（约 22% off）。
+
 相关工具：需要处理表格？可以试试 [Excel Kit Lite](https://github.com/Omari3hree/excel-kit-lite)。
 
 国内用户也可以在爱发电关注中文版动态：[爱发电主页](https://afdian.com/a/omari3hree)。

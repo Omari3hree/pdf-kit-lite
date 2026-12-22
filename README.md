@@ -128,6 +128,8 @@ This repository is the free edition. The **PDF Automation Kit (Pro)** adds four 
 
 If Lite does what you need, enjoy it. If you need the extra tools, the Pro Kit is here: [PDF Automation Kit on Gumroad](https://5836123617810.gumroad.com/l/pdf-automation-kit).
 
+> **Need both Excel and PDF tools?** The [Python Office Automation Bundle (Excel + PDF Kits — 12 Tools + Menus)](https://5836123617810.gumroad.com/l/office-automation-bundle) includes both Pro kits (Excel Automation Kit $9 + PDF Automation Kit $9, $18 separately) for **$14**, saving $4 (22% off).
+
 Related tools: working with spreadsheets? Try [Excel Kit Lite](https://github.com/Omari3hree/excel-kit-lite).
 
 ## License
